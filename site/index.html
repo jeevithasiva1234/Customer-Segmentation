@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Customer Segmentation Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Customer Segmentation</h1>
+      <nav>
+        <a href="#overview">Overview</a>
+        <a href="#visuals">Visuals</a>
+        <a href="#data">Data</a>
+        <a href="#insights">Insights</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="overview" class="hero">
+      <div class="hero-left">
+        <h2>Segmentation Report</h2>
+        <p>Concise visual report and actionable insights from the customer segmentation analysis.</p>
+      </div>
+      <div class="metrics">
+        <div class="metric">
+          <div class="metric-value">2</div>
+          <div class="metric-label">Clusters</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value">1000+</div>
+          <div class="metric-label">Customers (sample)</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value">0.42</div>
+          <div class="metric-label">Silhouette Score</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="highlights">
+      <h2>Highlights</h2>
+      <div class="highlights-grid">
+        <div class="highlight">
+          <div class="highlight-title">Top Segment</div>
+          <div class="highlight-body">High-Value customers (≈60%) with high average spend and frequency.</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-title">Growth Opportunity</div>
+          <div class="highlight-body">Second cluster shows lower spend but high engagement — target for upsell.</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-title">Stability</div>
+          <div class="highlight-body">Segmentation validated by silhouette and DB scores; clusters are reasonably separated.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visuals" class="gallery">
+      <h2>Visualizations</h2>
+      <div class="grid">
+        <div class="tile"><img src="/outputs/01_elbow_method.png" data-caption="Elbow Method" alt="Elbow"></div>
+        <div class="tile"><img src="/outputs/02_silhouette_scores.png" data-caption="Silhouette Scores" alt="Silhouette"></div>
+        <div class="tile"><img src="/outputs/03_davies_bouldin_scores.png" data-caption="Davies-Bouldin" alt="DB"></div>
+        <div class="tile"><img src="/outputs/04_cluster_distribution.png" data-caption="Cluster Distribution" alt="Distribution"></div>
+        <div class="tile"><img src="/outputs/05_pca_clusters.png" data-caption="PCA Clusters" alt="PCA"></div>
+        <div class="tile"><img src="/outputs/06_demographic_analysis.png" data-caption="Demographic Analysis" alt="Demographic"></div>
+        <div class="tile"><img src="/outputs/07_spending_patterns.png" data-caption="Spending Patterns" alt="Spending"></div>
+      </div>
+    </section>
+
+    <section id="data" class="cards">
+      <div class="card">
+        <h3>Data Files</h3>
+        <div class="file-list">
+          <a class="file-pill file-original" href="/data/customer_data.csv" target="_blank">Original CSV</a>
+          <a class="file-pill file-processed" href="/data/customer_data_processed.csv" target="_blank">Processed CSV</a>
+          <a class="file-pill file-scaled" href="/data/customer_data_scaled.csv" target="_blank">Scaled CSV</a>
+          <a class="file-pill file-clustered" href="/data/customer_data_clustered.csv" target="_blank">Clustered CSV</a>
+        </div>
+      </div>
+      <div class="card insights">
+        <h3>Business Insights</h3>
+        <div class="insights-body">
+          <a class="insight-pill" href="/reports/business_insights.txt" target="_blank">View full report</a>
+          <details>
+            <summary>Quick Summary</summary>
+            <p>Two clusters: High-Value and Growth Potential. See recommendations in the report.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="insights" class="report">
+      <h2>Business Insights (inline)</h2>
+      <div id="inline-insights" class="insights-content">Loading report…</div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <button class="modal-close" aria-label="Close">×</button>
+    <img class="modal-image" src="" alt="">
+    <div class="modal-caption"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">Generated June 5, 2026 — Local static site</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

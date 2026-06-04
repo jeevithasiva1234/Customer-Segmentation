@@ -1,0 +1,68 @@
+# .gitignore for Customer Segmentation Project
+
+# Data files
+data/*.csv
+data/*.xlsx
+data/*.parquet
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Output files
+outputs/*.png
+outputs/*.jpg
+outputs/*.pdf
+
+# Reports
+reports/*.txt
+reports/*.xlsx
+reports/*.csv
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Environment files
+.env
+.env.local
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Power BI
+*.pbix
+*.pbit
+
+# Excel backups
+~$*.xlsx
