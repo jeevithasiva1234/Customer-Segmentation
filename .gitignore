@@ -26,6 +26,8 @@ env/
 
 # Output files
 outputs/*.png
+!outputs/08_revenue_contribution.png
+!outputs/09_conversion_opportunities.png
 outputs/*.jpg
 outputs/*.pdf
 
