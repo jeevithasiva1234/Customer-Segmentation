@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', function(){
 document.addEventListener('DOMContentLoaded', function(){
   const container = document.getElementById('inline-insights');
   if(!container) return;
-  fetch('/reports/business_insights.txt')
+  fetch('../reports/business_insights.txt')
     .then(resp => {
       if(!resp.ok) throw new Error('Network response was not ok');
       return resp.text();

@@ -60,7 +60,8 @@ Customer Segmentation/
 │   ├── 05_pca_clusters.png
 │   ├── 06_demographic_analysis.png
 │   ├── 07_spending_patterns.png
-│   └── 08_revenue_contribution.png
+│   ├── 08_revenue_contribution.png
+│   └── 09_conversion_opportunities.png
 │
 ├── reports/                       # Generated reports
 │   └── business_insights.txt
@@ -258,6 +259,16 @@ The K-Means algorithm typically identifies segments such as:
 6. Demographic analysis by cluster
 7. Spending patterns analysis
 8. Revenue contribution by segment
+9. Conversion opportunities and revenue uplift analysis
+
+## 🌐 Local Site Viewer
+Open the generated static dashboard in your browser:
+
+```bash
+start site/index.html
+```
+
+This will display the report, visualizations, data links, and inline business insights in a local browser page.
 
 ### Reports
 - `business_insights.txt` - Comprehensive business analysis
